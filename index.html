@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CENTUX — Soberanía Tecnológica</title>
+  
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  
+  <!-- CDNs: Chart.js y Lucide Icons -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR FLOTANTE -->
+  <header class="navbar">
+    <div class="logo">
+      <i data-lucide="terminal" class="logo-icon"></i> CENTUX
+    </div>
+    <nav id="nav-menu" class="nav-links" aria-label="Principal">
+      <a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a>
+      <a href="#crecimiento" data-es="Crecimiento" data-en="Growth">Crecimiento</a>
+      <a href="#pilares" data-es="Pilares" data-en="Pillars">Pilares</a>
+      <div class="dropdown">
+        <button type="button" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="dd-menu"><span data-es="Explorar" data-en="Explore">Explorar</span> <i data-lucide="chevron-down"></i></button>
+        <div id="dd-menu" class="dropdown-menu">
+        <a href="#analisis" data-es="Análisis" data-en="Analysis">Análisis</a>
+      <a href="#estadisticas" data-es="Estadísticas" data-en="Stats">Estadísticas</a>
+      <a href="#ecosistema" data-es="Ecosistema" data-en="Ecosystem">Ecosistema</a>
+      <a href="#galeria" data-es="Galería" data-en="Gallery">Galería</a>
+      <a href="#articulos" data-es="Prensa" data-en="Press">Prensa</a>
+      </div>
+      </div>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-picker">
+        <button id="btn-es" class="lang-btn active" onclick="switchLanguage('es')">ES</button>
+        <span class="divider">|</span>
+        <button id="btn-en" class="lang-btn" onclick="switchLanguage('en')">EN</button>
+      </div>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Abrir menú"><i data-lucide="menu"></i></button>
+      <a href="#boletin" class="cta-boletin" data-es="Boletín" data-en="Bulletin">Boletín</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="inicio" class="section-container hero-section">
+      <div class="hero-content">
+        <p id="saludo" class="saludo" aria-live="polite"></p>
+        <div class="section-badge" data-es="Soberanía Tecnológica" data-en="Technological Sovereignty">Soberanía Tecnológica</div>
+        <h1 class="hero-title" data-es="China, cultura y código: la revolución silenciosa hacia Linux" data-en="China, culture and code: the silent revolution toward Linux">
+          China, cultura y código: la revolución silenciosa hacia Linux
+        </h1>
+        <p class="hero-subhead" data-es="Más allá del kernel: una decisión que reescribe la identidad digital de una nación, su soberanía y su futuro tecnológico además de cultural." data-en="Beyond the kernel: a decision rewriting a nation's digital identity, sovereignty, and tech future.">
+          Más allá del kernel: una decisión que reescribe la identidad digital de una nación, su soberanía y su futuro tecnológico además de cultural.
+        </p>
+        <a href="#analisis" class="hero-cta">
+          <span data-es="Explorar el contexto" data-en="Explore context">Explorar el contexto</span>
+          <i data-lucide="arrow-down-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- TIMELINE / CRECIMIENTO -->
+    <section id="crecimiento" class="section-container">
+      <div class="section-header">
+        <div class="section-badge" data-es="Crecimiento" data-en="Growth">Crecimiento</div>
+        <h2 data-es="La ruta hacia la autonomía cultural" data-en="The path toward cultural autonomy">La ruta hacia la autonomía cultural</h2>
+        <p class="section-desc" data-es="Un viaje por los hitos culturales, políticos y tecnológicos que definieron la transición." data-en="A journey through the cultural, political, and tech milestones defining the transition.">
+          Un viaje por los hitos culturales, políticos y tecnológicos que definieron la transición.
+        </p>
+      </div>
+
+      <div class="timeline-grid">
+        <article class="timeline-card">
+          <span class="card-year">2019</span>
+          <h3 data-es="Declaración de Soberanía Digital" data-en="Digital Sovereignty Declaration">Declaración de Soberanía Digital</h3>
+          <p data-es="Análisis profundo sobre la dependencia del software propietario externo y búsqueda de autonomía institucional." data-en="Deep analysis on proprietary software reliance leading towards institutional autonomy.">
+            Análisis profundo sobre la dependencia del software propietario externo y búsqueda de autonomía institucional.
+          </p>
+        </article>
+
+        <article class="timeline-card">
+          <span class="card-year">2020</span>
+          <h3 data-es="Política de Identidad Digital" data-en="Digital Identity Policy">Política de Identidad Digital</h3>
+          <p data-es="Creación de marcos conceptuales para impulsar el desarrollo de tecnología nativa a escala estatal." data-en="Conceptual frameworks set to drive native tech development at national scale.">
+            Creación de marcos conceptuales para impulsar el desarrollo de tecnología nativa a escala estatal.
+          </p>
+        </article>
+
+        <article class="timeline-card">
+          <span class="card-year">2022</span>
+          <h3 data-es="Estrategia de Autodeterminación" data-en="Self-Determination Strategy">Estrategia de Autodeterminación</h3>
+          <p data-es="Despliegue normativo estatal que prioriza la migración de infraestructura crítica al Kernel Linux." data-en="State deployment prioritizing critical infrastructure migration to Linux kernel.">
+            Despliegue normativo estatal que prioriza la migración de infraestructura crítica al Kernel Linux.
+          </p>
+        </article>
+
+        <article class="timeline-card">
+          <span class="card-year">2024</span>
+          <h3 data-es="El Ecosistema Propio" data-en="Native Ecosystem">El Ecosistema Propio</h3>
+          <p data-es="Consolidación de un universo autosostenible de distribuciones personalizadas y hardware optimizado." data-en="Consolidation of a self-sustaining ecosystem of native distros and optimized hardware.">
+            Consolidación de un universo autosostenible de distribuciones personalizadas y hardware optimizado.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PILARES ESTRATÉGICOS -->
+    <section id="pilares" class="section-container">
+      <div class="section-header">
+        <div class="section-badge" data-es="Pilares Estratégicos" data-en="Strategic Pillars">Pilares Estratégicos</div>
+        <h2 data-es="Los tres pilares de la soberanía tecnológica" data-en="The three pillars of tech sovereignty">Los tres pilares de la soberanía tecnológica</h2>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <i data-lucide="globe" class="pillar-icon"></i>
+          <h3 data-es="Identidad digital y cultura" data-en="Digital Identity & Culture">Identidad digital y cultura</h3>
+          <p data-es="La tecnología como expresión nacional. Un lenguaje digital propio que refleja valores y soberanía local." data-en="Technology as an expression of national identity. A native digital language reflecting values and growth.">
+            La tecnología como expresión nacional. Un lenguaje digital propio que refleja valores y soberanía local.
+          </p>
+        </article>
+
+        <article class="pillar-card">
+          <i data-lucide="shield-check" class="pillar-icon"></i>
+          <h3 data-es="Soberanía y autodeterminación" data-en="Sovereignty & Self-Determination">Soberanía y autodeterminación</h3>
+          <p data-es="Proteger la infraestructura crítica y garantizar que las decisiones tecnológicas clave queden en manos estatales." data-en="Protecting critical infrastructure and ensuring key technological decisions remain in national hands.">
+            Proteger la infraestructura crítica y garantizar que las decisiones tecnológicas clave queden en manos estatales.
+          </p>
+        </article>
+
+        <article class="pillar-card">
+          <i data-lucide="cpu" class="pillar-icon"></i>
+          <h3 data-es="Ecosistema tecnológico propio" data-en="Native Tech Ecosystem">Ecosistema tecnológico propio</h3>
+          <p data-es="Desarrollar sólidas capacidades endógenas: desde el silicio de procesadores hasta la nube pública." data-en="Developing endogenous technological capabilities: from silicon to cloud, focused on local innovation.">
+            Desarrollar sólidas capacidades endógenas: desde el silicio de procesadores hasta la nube pública.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ANÁLISIS DE FONDO -->
+    <section id="analisis" class="section-container feature-article-section">
+      <div class="feature-image-wrapper">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" alt="Servidores de Infraestructura" class="feature-img">
+        <div class="img-credit">
+          <span>Licencia Libre / <a href="https://unsplash.com/photos/752_TW5B3fI" target="_blank" rel="noopener">Unsplash</a></span>
+        </div>
+      </div>
+      <div class="feature-content">
+        <div class="section-badge" data-es="Análisis de fondo" data-en="In-depth Analysis">Análisis de fondo</div>
+        <h2 data-es="Cuando la cultura impulsa la tecnología" data-en="When culture drives technology">Cuando la cultura impulsa la tecnología</h2>
+        <p data-es="La transición no es solo técnica; es una redefinición de la identidad digital de una nación. Para permitir a lugares como China crecer, se impulsa la educación técnica en sistemas operativos libres." data-en="The transition is not merely technical; it is a redefinition of a nation's digital identity and its place in the world through education.">
+          La transición no es solo técnica; es una redefinición de la identidad digital de una nación. Para permitir a lugares como China crecer, se impulsa la educación técnica en sistemas operativos libres.
+        </p>
+        <blockquote class="quote-box">
+          <p data-es="“La tecnología no es solo herramientas — es la expresión digital de la identidad de una nación.”" data-en="“Technology is not just tools — it is the digital expression of a nation's identity.”">
+            “La tecnología no es solo herramientas — es la expresión digital de la identidad de una nación.”
+          </p>
+          <cite>— Dr. C.Daniel Jurado, Centux Institute</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ESTADÍSTICAS Y GRÁFICAS -->
+    <section id="estadisticas" class="section-container">
+      <div class="section-header">
+        <div class="section-badge" data-es="Estadísticas" data-en="Statistics">Estadísticas</div>
+        <h2 data-es="Centux en cifras de soberanía" data-en="Centux in sovereignty figures">Centux en cifras de soberanía</h2>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-number">87%</span>
+          <p data-es="Migración gubernamental a Linux" data-en="Government migration to Linux">Migración gubernamental a Linux</p>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">6</span>
+          <p data-es="Distribuciones nacionales activas" data-en="Active national distros">Distribuciones nacionales activas</p>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">1.4M+</span>
+          <p data-es="Servidores migrados" data-en="Migrated servers">Servidores migrados</p>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">¥200B+</span>
+          <p data-es="Inversión estatal en software libre" data-en="State investment in open source">Inversión estatal en software libre</p>
+        </div>
+      </div>
+
+      <div class="charts-container">
+        <div class="chart-card">
+          <h3 data-es="Adopción de Sistemas Operativos en Infraestructura Estatal (%)" data-en="OS Adoption in State Infrastructure (%)">
+            Adopción de Sistemas Operativos en Infraestructura Estatal (%)
+          </h3>
+          <div class="chart-wrapper">
+            <canvas id="adoptionChart"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3 data-es="Cuota de Mercado de Distribuciones Chinas" data-en="Market Share of Chinese Linux Distros">
+            Cuota de Mercado de Distribuciones Chinas
+          </h3>
+          <div class="chart-wrapper">
+            <canvas id="distroChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ECOSISTEMA -->
+    <section id="ecosistema" class="section-container">
+      <div class="section-header">
+        <div class="section-badge" data-es="Ecosistema" data-en="Ecosystem">Ecosistema</div>
+        <h2 data-es="El ecosistema Linux chino" data-en="The Chinese Linux Ecosystem">El ecosistema Linux chino</h2>
+      </div>
+
+      <div class="eco-grid">
+        <div class="eco-card">
+          <h4>openKylin</h4>
+          <p data-es="Soberanía de escritorio para consumo masivo." data-en="Desktop sovereignty for mass adoption.">Soberanía de escritorio para consumo masivo.</p>
+        </div>
+        <div class="eco-card">
+          <h4>Deepin</h4>
+          <p data-es="Enfoque estético y amplia comunidad de desarrolladores." data-en="Esthetic focus and developer community.">Enfoque estético y amplia comunidad de desarrolladores.</p>
+        </div>
+        <div class="eco-card">
+          <h4>UOS (UnionTech)</h4>
+          <p data-es="Entorno unificado empresarial y gubernamental." data-en="Unified system for enterprise & state.">Entorno unificado empresarial y gubernamental.</p>
+        </div>
+        <div class="eco-card">
+          <h4>openEuler</h4>
+          <p data-es="Optimizado para servidores y la nube pública." data-en="Optimized for cloud and server infrastructure.">Optimizado para servidores y la nube pública.</p>
+        </div>
+        <div class="eco-card">
+          <h4>Kylin OS</h4>
+          <p data-es="Despliegues en sectores de alta seguridad." data-en="High-security deployments.">Despliegues en sectores de alta seguridad.</p>
+        </div>
+        <div class="eco-card">
+          <h4>Ubuntu Kylin</h4>
+          <p data-es="Puente de transición cultural y aprendizaje." data-en="Bridge for cultural transition & learning.">Puente de transición cultural y aprendizaje.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA / SLIDER -->
+    <section id="galeria" class="section-container">
+      <div class="section-header">
+        <div class="section-badge" data-es="Galería" data-en="Gallery">Galería</div>
+        <h2 data-es="Imágenes del ecosistema tecnológico" data-en="Images of the tech ecosystem">Imágenes del ecosistema tecnológico</h2>
+      </div>
+      <div id="slider" class="slider" role="region" aria-roledescription="carrusel" tabindex="0">
+      <figure class="slide is-active">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=80" alt="Servidores de infraestructura">
+        <figcaption data-es="Infraestructura y servidores" data-en="Infrastructure and servers">Infraestructura y servidores</figcaption>
+        <span class="img-attribution"><a href="https://unsplash.com/photos/752_TW5B3fI" target="_blank" rel="noopener">Unsplash</a></span>
+      </figure>
+      <figure class="slide">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80" alt="Microchips">
+        <figcaption data-es="Microchips y hardware" data-en="Microchips and hardware">Microchips y hardware</figcaption>
+        <span class="img-attribution"><a href="https://unsplash.com/photos/b216_2a_8aM" target="_blank" rel="noopener">Unsplash</a></span>
+      </figure>
+      <figure class="slide">
+        <img src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1000&q=80" alt="Código fuente">
+        <figcaption data-es="Código y software libre" data-en="Code and open source">Código y software libre</figcaption>
+        <span class="img-attribution"><a href="https://unsplash.com/photos/1K8pGLgju2w" target="_blank" rel="noopener">Unsplash</a></span>
+      </figure>
+      <figure class="slide">
+        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80" alt="Terminal de comandos">
+        <figcaption data-es="Terminal y cultura tech" data-en="Terminal and tech culture">Terminal y cultura tech</figcaption>
+        <span class="img-attribution"><a href="https://unsplash.com/photos/p39p6123" target="_blank" rel="noopener">Unsplash</a></span>
+      </figure>
+      <figure class="slide">
+        <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1000&q=80" alt="Diseño de interfaz">
+        <figcaption data-es="Diseño UX e interfaces" data-en="UX design and interfaces">Diseño UX e interfaces</figcaption>
+        <span class="img-attribution"><a href="https://unsplash.com/photos/CCx5VTsh2fU" target="_blank" rel="noopener">Unsplash</a></span>
+      </figure>
+        <button class="slider-btn prev" type="button"><i data-lucide="chevron-left"></i></button>
+        <button class="slider-btn next" type="button"><i data-lucide="chevron-right"></i></button>
+        <div class="slider-controls">
+          <div class="slider-dots"></div>
+          <button class="slider-play" type="button"></button>
+          <span class="slider-status" aria-live="off"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRENSA CON MÁS IMÁGENES DE USO LIBRE -->
+    <section id="articulos" class="section-container">
+      <div class="section-header">
+        <div class="section-badge" data-es="Análisis y Prensa" data-en="Analysis & Press">Análisis y Prensa</div>
+        <h2 data-es="Lecturas recomendadas" data-en="Recommended Readings">Lecturas recomendadas</h2>
+      </div>
+
+      <div class="articles-grid">
+        <article class="article-card">
+          <div class="article-img-box">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="Microchips" class="article-img">
+            <span class="img-attribution"><a href="https://unsplash.com/photos/b216_2a_8aM" target="_blank" rel="noopener">Unsplash</a></span>
+          </div>
+          <div class="article-body">
+            <span class="article-tag" data-es="GEOPOLÍTICA" data-en="GEOPOLITICS">GEOPOLÍTICA</span>
+            <h3 data-es="Microchips nacionales impulsan nuevos SO" data-en="Native microchips power new OS">
+              Microchips nacionales impulsan nuevos SO
+            </h3>
+            <div class="article-meta">
+              <span>14 Ene 2026</span> • <span>5 min lect.</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <div class="article-img-box">
+            <img src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=600&q=80" alt="Código" class="article-img">
+            <span class="img-attribution"><a href="https://unsplash.com/photos/1K8pGLgju2w" target="_blank" rel="noopener">Unsplash</a></span>
+          </div>
+          <div class="article-body">
+            <span class="article-tag" data-es="SOFTWARE LIBRE" data-en="OPEN SOURCE">SOFTWARE LIBRE</span>
+            <h3 data-es="Anatomía técnica del kernel soberano" data-en="Technical anatomy of sovereign kernel">
+              Anatomía técnica del kernel soberano
+            </h3>
+            <div class="article-meta">
+              <span>10 Ene 2026</span> • <span>8 min lect.</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <div class="article-img-box">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80" alt="Terminal" class="article-img">
+            <span class="img-attribution"><a href="https://unsplash.com/photos/p39p6123" target="_blank" rel="noopener">Unsplash</a></span>
+          </div>
+          <div class="article-body">
+            <span class="article-tag" data-es="CULTURA TECH" data-en="TECH CULTURE">CULTURA TECH</span>
+            <h3 data-es="Adaptación burocrática a la terminal" data-en="Bureaucratic adaptation to terminal">
+              Adaptación burocrática a la terminal
+            </h3>
+            <div class="article-meta">
+              <span>03 Ene 2026</span> • <span>6 min lect.</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <div class="article-img-box">
+            <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=600&q=80" alt="Diseño de interfaz" class="article-img">
+            <span class="img-attribution"><a href="https://unsplash.com/photos/CCx5VTsh2fU" target="_blank" rel="noopener">Unsplash</a></span>
+          </div>
+          <div class="article-body">
+            <span class="article-tag" data-es="DISEÑO UX" data-en="UX DESIGN">DISEÑO UX</span>
+            <h3 data-es="Interfaces gráficas con identidad cultural" data-en="GUI with cultural identity">
+              Interfaces gráficas con identidad cultural
+            </h3>
+            <div class="article-meta">
+              <span>28 Dic 2025</span> • <span>4 min lect.</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  <!-- BOLETÍN: formulario con mensaje personalizado -->
+    <section id="boletin" class="section-container">
+      <div class="section-header">
+        <div class="section-badge" data-es="Boletín" data-en="Bulletin">Boletín</div>
+        <h2 data-es="Recibe el análisis en tu correo" data-en="Get the analysis in your inbox">Recibe el análisis en tu correo</h2>
+      </div>
+      <form id="form-boletin" class="boletin-form" novalidate>
+        <div class="field">
+          <label for="nombre" data-es="Nombre" data-en="Name">Nombre</label>
+          <input id="nombre" name="nombre" type="text" autocomplete="given-name" required>
+        </div>
+        <div class="field">
+          <label for="email" data-es="Correo electrónico" data-en="Email">Correo electrónico</label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="form-mensaje">
+        </div>
+        <button type="submit" class="hero-cta" data-es="Suscribirme" data-en="Subscribe">Suscribirme</button>
+      </form>
+      <p id="form-mensaje" class="form-mensaje" role="status"></p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div>
+        <strong style="color: var(--text-white);">CENTUX</strong> — Investigación de Soberanía Digital Global.
+      </div>
+      <div>
+        © 2026 CENTUX. Licencia de Contenido Abierto.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
